@@ -55,7 +55,7 @@ If you use this code, please cite the paper and, if relevant, this repository.
 
 [1] B. M. Faza, R. Darmawan, R. P. Purba, Z. P. Basuki, S. Gajula, A. G. Putrada, A. S. D. Kurniasari, and G. M. Firdaus, "Bat Algorithm-Optimized Multilayer Perceptron (BA-MLP) for Intrusion Detection in Internet of Things Networks," *Indonesian Journal on Computing (Indo-JC)*, 2026, submitted.
 
-[2] B. M. Faza, R. Darmawan, R. P. Purba, Z. P. Basuki, S. Gajula, A. G. Putrada, A. S. D. Kurniasari, and G. M. Firdaus, "BA-MLP: Bat Algorithm-optimized multilayer perceptron for classification and regression," GitHub repository, 2026. [Online]. Available: https://github.com/citirg/ba-mlp
+[2] B. M. Faza, R. Darmawan, R. P. Purba, Z. P. Basuki, S. Gajula, A. G. Putrada, A. S. D. Kurniasari, and G. M. Firdaus, "Bat Algorithm-Optimized Multilayer Perceptron (BA-MLP) for Intrusion Detection in Internet of Things Networks," GitHub repository, 2026. [Online]. Available: https://github.com/citirg/ba-mlp
 
 ### BibTeX
 
@@ -69,7 +69,7 @@ If you use this code, please cite the paper and, if relevant, this repository.
 }
 
 @misc{faza2026bamlpcode,
-  title        = {{BA-MLP}: Bat Algorithm-optimized multilayer perceptron for classification and regression},
+  title        = {Bat Algorithm-Optimized Multilayer Perceptron ({BA-MLP}) for Intrusion Detection in Internet of Things Networks},
   author       = {Faza, Binar Muhammad and Darmawan, Rizky and Purba, Riyan Permana and Basuki, Zuhri Pratisto and Gajula, Sreenivasulu and Putrada, Aji Gautama and Kurniasari, Andi Shafira Dyah and Firdaus, Gian Maxmillian},
   howpublished = {GitHub repository},
   year         = {2026},
